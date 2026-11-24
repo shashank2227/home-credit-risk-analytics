@@ -1,0 +1,38 @@
+HOME CREDIT DEFAULT RISK -- CREDIT RISK SCORECARD VALIDATION REPORT
+==============================================================================
+Scored Applicants      : 307,511
+Baseline Default Rate  : 8.07%
+Out-of-Sample ROC-AUC  : 0.7582
+Out-of-Sample PR-AUC   : 0.2400 (2.97x lift over baseline)
+Kolmogorov-Smirnov (KS): 0.3851 (38.5 pts)
+
+TOP 12 FEATURES BY INFORMATION VALUE (IV):
+                     feature  missing_pct  information_value predictive_power
+             ext_source_mean         0.06             0.6080           Strong
+                ext_source_3        19.83             0.3293           Strong
+                ext_source_2         0.21             0.3063           Strong
+                ext_source_1        56.38             0.1508           Medium
+       estimated_term_months         0.00             0.1499           Medium
+            employment_years        18.01             0.1112           Medium
+ bureau_debt_to_credit_ratio        14.67             0.1021           Medium
+                   age_years         0.00             0.0844             Weak
+       credit_to_goods_ratio         0.09             0.0767             Weak
+prev_avg_credit_to_app_ratio         5.68             0.0702             Weak
+           prev_refusal_rate         5.35             0.0690             Weak
+    cc_avg_utilization_ratio        72.02             0.0641             Weak
+
+RISK TIER CALIBRATION TABLE:
+                 risk_tier  loans  defaults  avg_pd_pct  actual_default_pct  avg_credit_score  total_exposure_m  share_of_loans_pct  share_of_defaults_pct
+      Tier A - Prime (<3%)  82016      1553        1.91                1.89               606           53385.6               26.67                   6.26
+  Tier B - Low Risk (3-6%)  86422      3661        4.36                4.24               554           53365.7               28.10                  14.75
+ Tier C - Standard (6-10%)  59458      4611        7.76                7.76               518           34737.6               19.34                  18.57
+Tier D - Elevated (10-18%)  48726      6692       13.28               13.73               483           26883.3               15.85                  26.96
+ Tier E - High Risk (18%+)  30889      8308       27.26               26.90               433           15834.8               10.04                  33.47
+
+UNDERWRITING CUTOFF SIMULATOR PREVIEW:
+      Reject Top  5% Riskiest -> Prevents  20.6% of ALL defaults | Gives up  4.2% loan volume | New Portfolio Default Rate: 6.75%
+      Reject Top 10% Riskiest -> Prevents  33.3% of ALL defaults | Gives up  8.6% loan volume | New Portfolio Default Rate: 5.98%
+      Reject Top 15% Riskiest -> Prevents  43.6% of ALL defaults | Gives up 13.0% loan volume | New Portfolio Default Rate: 5.36%
+      Reject Top 20% Riskiest -> Prevents  51.9% of ALL defaults | Gives up 17.6% loan volume | New Portfolio Default Rate: 4.85%
+
+Total runtime: 52.5s
