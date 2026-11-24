@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: int_bureau_borrower_summary
+    description: "2-step rollup of 27.3M bureau_balance and 1.72M bureau loans to borrower grain."
+    columns:
+      - name: sk_id_curr
+        data_tests: [unique, not_null]
+
+  - name: int_previous_applications_summary
+    description: "Rollup of 1.67M prior internal Home Credit applications to borrower grain."
+    columns:
+      - name: sk_id_curr
+        data_tests: [unique, not_null]
+
+  - name: int_installments_dpd_summary
+    description: "Rollup of 13.6M historical installment payments and DPD metrics to borrower grain."
+    columns:
+      - name: sk_id_curr
+        data_tests: [unique, not_null]
+
+  - name: int_pos_cc_behavior_summary
+    description: "Rollup of 10.0M POS cash and 3.84M credit card balance logs to borrower grain."
+    columns:
+      - name: sk_id_curr
+        data_tests: [unique, not_null]

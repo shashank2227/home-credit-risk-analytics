@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: dim_borrowers
+    description: "Kimball Borrower Dimension (307,511 rows) with demographics, thin-file status, and worst DPD buckets."
+    columns:
+      - name: sk_id_curr
+        data_tests: [unique, not_null]
+      - name: borrower_history_segment
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Thin-File (No Bureau)', 'Bureau Clean (0 DPD)', 'Bureau Mild DPD (1-30)', 'Bureau Severe DPD (30+)']
+      - name: worst_historical_dpd_bucket
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['0 DPD (Clean)', '1-30 DPD', '31-60 DPD', '60+ DPD / Severe']
+
+  - name: fct_loan_applications
+    description: "Kimball Core Fact & Feature Mart (307,511 rows) combining loan exposure, default labels, and 58.1M rolled-up behavioral records."
+    columns:
+      - name: sk_id_curr
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_borrowers')
+                field: sk_id_curr
+      - name: is_default
+        data_tests: [not_null]
+
+  - name: mart_mis_portfolio_dpd_summary
+    description: "Pre-aggregated Gold MIS mart for automated Excel Power Query portfolio delinquency reporting."
+    columns:
+      - name: total_applications
+        data_tests: [not_null]
