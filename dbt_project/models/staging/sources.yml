@@ -1,0 +1,22 @@
+version: 2
+
+sources:
+  - name: raw_home_credit
+    description: "Unmodified Bronze-layer Home Credit Default Risk tables (58.4M rows) loaded via bulk COPY."
+    database: home_credit_dw
+    schema: raw
+    tables:
+      - name: application_train
+        description: "307,511 current loan applications with target default label (0 = Repaid, 1 = Defaulted)."
+      - name: bureau
+        description: "1.72M prior external credit bureau loans reported by other financial institutions."
+      - name: bureau_balance
+        description: "27.3M monthly historical balance and DPD status snapshots for bureau credits."
+      - name: previous_application
+        description: "1.67M prior internal Home Credit loan applications and approval/refusal outcomes."
+      - name: pos_cash_balance
+        description: "10.0M monthly POS and cash loan balance and DPD snapshots."
+      - name: credit_card_balance
+        description: "3.84M monthly credit card balance, limit, drawing, and DPD snapshots."
+      - name: installments_payments
+        description: "13.6M individual installment due-date vs. payment-date and payment-amount logs."

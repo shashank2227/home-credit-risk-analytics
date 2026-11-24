@@ -1,0 +1,24 @@
+name: 'home_credit_dbt'
+version: '1.0.0'
+config-version: 2
+
+profile: 'home_credit_dbt'
+
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  home_credit_dbt:
+    staging:
+      +schema: staging
+      +materialized: view
+    intermediate:
+      +schema: intermediate
+      +materialized: table
+    marts:
+      +schema: marts
+      +materialized: table

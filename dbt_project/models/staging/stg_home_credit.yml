@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: stg_hc__applications
+    description: "Cleaned current loan applications at 1-row-per-applicant grain with sentinel flags."
+    columns:
+      - name: sk_id_curr
+        description: "Primary key for current loan application."
+        data_tests:
+          - unique
+          - not_null
+      - name: is_default
+        description: "Binary default label (0 = Repaid, 1 = Payment Difficulty / Default)."
+        data_tests:
+          - not_null
+      - name: contract_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Cash loans', 'Revolving loans']
+      - name: gender
+        description: "Borrower gender (raw 'XNA' cleaned to NULL)."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['M', 'F']
+
+  - name: stg_hc__bureau
+    description: "Cleaned external credit bureau loan history."
+    columns:
+      - name: sk_id_bureau
+        description: "Primary key for external bureau loan record."
+        data_tests:
+          - unique
+          - not_null
+      - name: sk_id_curr
+        data_tests:
+          - not_null
+      - name: bureau_credit_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Closed', 'Active', 'Sold', 'Bad debt']
+
+  - name: stg_hc__previous_applications
+    description: "Cleaned prior internal Home Credit loan applications with 365243 sentinels nulled."
+    columns:
+      - name: sk_id_prev
+        description: "Primary key for prior internal application."
+        data_tests:
+          - unique
+          - not_null
+      - name: sk_id_curr
+        data_tests:
+          - not_null
+      - name: prev_contract_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Approved', 'Canceled', 'Refused', 'Unused offer']
