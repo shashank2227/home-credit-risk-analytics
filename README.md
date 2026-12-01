@@ -118,7 +118,5 @@ home-credit-risk-analytics/
 Data Analyst | SQL • Python • Power BI • Excel MIS
 
 * **GitHub:** [@shashank2227](https://github.com/shashank2227)
-* **LinkedIn:** [LinkedIn Profile](www.linkedin.com/in/shashank-sinha-428535198
-
-)
+* **LinkedIn:** [LinkedIn](www.linkedin.com/in/shashank-sinha-428535198)
 * **Email:** shashank2227@gmail.com
