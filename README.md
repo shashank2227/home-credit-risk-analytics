@@ -115,4 +115,5 @@ home-credit-risk-analytics/
 ## Author
 
 **Shashank Sinha** — Data Analyst (SQL • Python • Power BI • Excel MIS)  
-[GitHub](https://github.com/shashank2227) | [LinkedIn](https://www.linkedin.com/in/shashank-sinha-428535198/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shashank-sinha-428535198)
+[![Email](https://img.shields.io/badge/Email-shashank2227%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shashank2227@gmail.com)
