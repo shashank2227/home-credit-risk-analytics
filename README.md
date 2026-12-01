@@ -6,6 +6,19 @@ The platform spans **data engineering (PostgreSQL + dbt Kimball Star Schema)**, 
 
 ---
 
+## Power BI Executive Dashboard
+
+### 1. Executive Portfolio Overview (Baseline Health & Scorecard Calibration)
+![Executive Portfolio Overview](docs/pbi_page1_overview.png)
+
+### 2. Risk-Appetite What-If Simulator (Live Profit Optimization Curve)
+![Risk-Appetite Simulator](docs/pbi_page2_simulator.png)
+
+### 3. Borrower & DPD Diagnostics (Demographics, Tenure Sentinel & Behavioral Profile)
+![Borrower and DPD Diagnostics](docs/pbi_page3_diagnostics.png)
+
+---
+
 ## Executive Impact & Key Findings
 
 * **Headline Policy Recommendation (`70%` LGD, `12%` NIM):** Auto-declining the **riskiest 15% of applicants** maximizes portfolio economics — preventing **43.56% of all defaults** while forfeiting **13.03% of loan volume**, slashing the portfolio default rate from **8.07% to 5.36% (-271 bps)** and lifting Net Profit by **+1.66B Monetary Units** (+120M beyond a 10% Tier E cutoff).
@@ -47,18 +60,6 @@ The platform spans **data engineering (PostgreSQL + dbt Kimball Star Schema)**, 
 
 ---
 
-## Power BI Executive Dashboard
-
-### 1. Executive Portfolio Overview (Baseline Health & Scorecard Calibration)
-![Executive Portfolio Overview](docs/pbi_page1_overview.png)
-
-### 2. Risk-Appetite What-If Simulator (Live Profit Optimization Curve)
-![Risk-Appetite Simulator](docs/pbi_page2_simulator.png)
-
-### 3. Borrower & DPD Diagnostics (Demographics, Tenure Sentinel & Behavioral Profile)
-![Borrower and DPD Diagnostics](docs/pbi_page3_diagnostics.png)
-
----
 
 ## Automated Excel MIS Pack (Live Reconciliation)
 
