@@ -16,3 +16,4 @@ dbt_project/logs/
 .env
 profiles.yml
 !docs/*.csv
+~$*
